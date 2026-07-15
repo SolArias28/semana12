@@ -1,0 +1,9 @@
+Creación de la causa: Un ciudadano ingresa a la plataforma, describe la problemática o solicitud y selecciona la entidad a la que va dirigida.
+
+Registro y publicación: El sistema guarda la petición de forma segura en la base de datos y la publica en la plataforma para que sea visible para toda la comunidad.
+
+Recolección de apoyos: Otros ciudadanos interesados ingresan, leen la causa y registran su respaldo digital con un solo clic.
+
+Conteo automático: El sistema suma y valida los apoyos recibidos en tiempo real, garantizando la transparencia y seguridad de los datos de los firmantes.
+
+Generación del PDF formal: Al alcanzar la meta de apoyos, el sistema compila la información y genera automáticamente un documento PDF,con estructura de derecho de petición formal, listo para radicarse ante la institución correspondiente.

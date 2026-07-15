@@ -1,0 +1,7 @@
+Automatización: Notificación de Nueva Causa en Canal Público de Telegram
+
+Evento que activa la automatización: El registro exitoso de una nueva causa en la base de datos de la plataforma. Este evento activa un webhook de n8n que conecta con un bot de Telegram.
+
+Mensaje que se envía: Nueva causa creada en la plataforma! Título: titulo_de_la_causa. Fecha: fecha_de_creación. Apoya esta iniciativa ingresando a la plataforma.
+
+Información que no debe enviarse por seguridad: No se deben enviar nombres completos, números de cédula, correos electrónicos, números de teléfono ni direcciones de los ciudadanos. Tampoco se debe incluir la descripción detallada si contiene datos personales de terceros o comentarios sensibles.

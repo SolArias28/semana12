@@ -1,0 +1,21 @@
+Entidad: Causa Representa la iniciativa creada por un ciudadano
+
+id: Entero. Identificador único de la causa.
+
+titulo: Texto. Título breve o nombre de la causa.
+
+descripcion: Texto largo. Detalle de la problemática y la solicitud formal.
+
+fecha: Fecha y hora. Momento exacto en que se creó la causa.
+
+
+
+Entidad: Apoyo Representa el respaldo de un ciudadano a una causa
+
+id: Entero . Identificador único del registro de apoyo.
+
+causa_id: Entero Clave Foránea. Código que vincula este apoyo con el id de la Causa correspondiente.
+
+nombre: Texto. Nombre completo de la persona que apoya.
+
+fecha: Fecha y hora. Momento exacto en el que se registró el apoyo.
